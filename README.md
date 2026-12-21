@@ -1,5 +1,12 @@
-# S03-S2
+# S03-S2 · Báo cáo việc đã xong
 
-- Bài làm trong repo: [S2/todo-s2/](S2/todo-s2/), nhật ký: [S2/todo-s2/nhat_ky.md](S2/todo-s2/nhat_ky.md)
-- Kết quả kiểm tra: [.homework-result.json](.homework-result.json)
-- Ghi chú công cụ, các bước chưa thực hiện và phân biệt kết quả dự kiến với bằng chứng chạy thật: [ket_qua_tool.md](ket_qua_tool.md)
+Chạy từ thư mục gốc của repo với Node.js và npm.
+
+```sh
+npm test
+node src/app.js 2026-12-11
+node src/app.js 2026-12-11 Nam
+node src/app.js 2026-12-11 xong
+```
+
+Xem [nhật ký kiểm chứng](nhat_ky.md), [bản lưu báo cáo tuần](ban_luu.txt) và [đề bài](S2/de_bai.md).
